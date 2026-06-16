@@ -121,14 +121,3 @@ The test suite covers:
 - **Service layer** (`test_trading_service.py`): Pre-trade risk checks (cash, position), order lifecycle (open → filled → cancelled), price-time matching, partial fills, IOC expiry, portfolio cash and position updates.
 
 All tests use an in-memory SQLite database — no MySQL, Kafka, or Redis required to run them.
-
-## Suggested Enterprise Enhancements
-
-- Authentication, tenant isolation, and role-based approvals.
-- WebSocket streaming for order book, fills, and portfolio updates.
-- Supervisor approval workflow for large or restricted orders.
-- Full buying-power reservation and release.
-- Separate risk, matching, portfolio, settlement, and event publisher services.
-- Alembic migrations and seeded reference-data migrations.
-- Audit trail, compliance exports, and observability dashboards.
-
