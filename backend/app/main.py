@@ -12,7 +12,7 @@ settings = get_settings()
 app = FastAPI(
     title=settings.app_name,
     version="1.0.0",
-    description="Simplified stock trading order engine with matching, Kafka events, and async workers.",
+    description="Fulcrum — simplified stock trading order engine with price-time priority matching, Kafka events, and async workers.",
 )
 
 app.add_middleware(

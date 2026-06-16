@@ -1,8 +1,8 @@
-# Astra Trading Engine
+# Fulcrum — Stock Trading Order Engine
 
-A simplified stock trading order engine for the technical evaluation assignment.
+A simplified stock trading order engine built for the technical evaluation assignment.
 
-The implementation covers order placement, pre-trade validation, matching, trade execution, portfolio updates, Kafka events, Celery background processing, MySQL persistence, and a responsive React trading console.
+Fulcrum covers order placement, pre-trade validation, price-time priority matching, trade execution, portfolio updates, Kafka events, Celery background processing, MySQL persistence, and a responsive React trading console.
 
 ## Stack
 

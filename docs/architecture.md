@@ -1,6 +1,6 @@
-# Architecture Overview
+# Fulcrum — Architecture Overview
 
-The solution implements assignment 3: a simplified stock trading order engine.
+Fulcrum implements assignment 3: a simplified stock trading order engine.
 
 ## Components
 

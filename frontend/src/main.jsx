@@ -120,8 +120,8 @@ function App() {
       <section className="workspace">
         <header className="topbar">
           <div>
-            <p className="eyebrow">Enterprise order engine</p>
-            <h1>Astra Trading Console</h1>
+            <p className="eyebrow">Stock Trading Order Engine</p>
+            <h1>Fulcrum</h1>
           </div>
           <div className="topbar-actions">
             <select value={selectedAccount} onChange={(event) => setSelectedAccount(Number(event.target.value))}>
